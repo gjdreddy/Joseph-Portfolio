@@ -1,0 +1,96 @@
+@import "tailwindcss";
+@import "../styles/animations.css";
+
+@theme inline {
+  --color-pure-white: #FFFFFF;
+  --color-royal-blue: #3B82F6;
+  --color-hyacinth: #8B5CF6;
+  --color-blackberry: #171B3A;
+  --color-jet-black: #08090D;
+
+  --font-display: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --brand-white: #FFFFFF;
+  --brand-royal: #3B82F6;
+  --brand-hyacinth: #8B5CF6;
+  --brand-blackberry: #171B3A;
+  --brand-jet: #08090D;
+}
+
+html {
+  background-color: #08090D;
+  color: #FFFFFF;
+  scroll-behavior: auto;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #08090D;
+  color: #FFFFFF;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: rgba(59, 130, 246, 0.35);
+  color: #FFFFFF;
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #08090D;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #171B3A;
+  border-radius: 9999px;
+  border: 2px solid #08090D;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3B82F6;
+}
+
+/* Glassmorphism & Brand Surfaces */
+.glass-dark {
+  background: rgba(23, 27, 58, 0.48);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.glass-light {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(23, 27, 58, 0.08);
+}
+
+.brand-gradient-text {
+  background: linear-gradient(120deg, #FFFFFF 0%, #3B82F6 55%, #8B5CF6 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.brand-accent-gradient {
+  background: linear-gradient(135deg, #3B82F6 0%, #8B5CF6 100%);
+}
+
+.glow-royal {
+  box-shadow: 0 0 40px -10px rgba(59, 130, 246, 0.45);
+}
+
+.glow-hyacinth {
+  box-shadow: 0 0 40px -10px rgba(139, 92, 246, 0.4);
+}
